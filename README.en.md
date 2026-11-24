@@ -2,13 +2,13 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![HOLO Mãos](guia/assets/banner.jpg)](https://inematds.github.io/holo-maos/guia/en/)
+[![HOLO Mãos](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step): **https://inematds.github.io/holo-maos/guia/en/**
+Complete guide (landing page + step-by-step): **https://linnoff88-dev.github.io/
 
-An INEMA layer on top of **HOLO** (Zubair Trabzada, AI Workshop): a “deck” that runs in the
+An ARCKHÉ layer on top of **HOLO** (Zubair Trabzada, AI Workshop): a “deck” that runs in the
 browser and turns your webcam into an interface — pinch a card in the air, drag it,
 throw it, bring two hands together to zoom, and make the peace sign to put everything back in order.
 
@@ -17,14 +17,14 @@ page itself**, and camera frames never leave your machine. No API key, no accoun
 
 > **This repository is NOT the original project.** HOLO’s code is by Zubair Trabzada,
 > MIT, and lives at **https://github.com/zubair-trabzada/holo-gestures**. Here you’ll find:
-> the **analysis** of what can be done with this in INEMA ([ANALISE.md](ANALISE.md)), the
+> the **analysis** of what can be done with this in ARCKHÉ ([ANALISE.md](ANALISE.md)), the
 > **evidence** that it runs on Linux, and the **Brazilian Portuguese adaptation**.
 
 ## Get running in 2 minutes
 
 ```bash
 bash scripts/baixar-upstream.sh     # clones the official repo into upstream/
-python3 scripts/aplicar-ptbr.py     # applies the Brazilian Portuguese layer + INEMA notes
+python3 scripts/aplicar-ptbr.py     # applies the Brazilian Portuguese layer + ARCKHÉ notes
 cd upstream && python3 server.py    # Python 3 standard library only
 ```
 
@@ -64,7 +64,7 @@ to `pt-BR`). It saves the original as `holo.html.original` and **warns** if the 
 changed any text, rather than partially translating it. After a `git pull` in
 upstream, just run it again.
 
-The sample notes in `notas-inema/` replace the author's — `holo.json` automatically
+The sample notes in `notas-ARCKHÉ/` replace the author's — `holo.json` automatically
 points to them.
 
 ## Your own notes
@@ -84,4 +84,4 @@ files become cards:
 - **3D models** — Smithsonian scans (Apollo 11, Triceratops), CC0.
 - The **“HOLO Start Here” PDF** and the post text are original material by Zubair: **not
   redistributed here**, only cited as sources.
-- Our work (analysis, Brazilian Portuguese adaptation, guide): MIT, INEMA.
+- Our work (analysis, Brazilian Portuguese adaptation, guide): MIT, ARCKHÉ.

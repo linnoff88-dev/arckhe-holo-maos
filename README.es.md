@@ -2,13 +2,13 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![HOLO Mãos](guia/assets/banner.jpg)](https://inematds.github.io/holo-maos/guia/es/)
+[![HOLO Mãos](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/holo-maos/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
 
-Capa de INEMA sobre **HOLO** (Zubair Trabzada, AI Workshop): un «deck» que funciona en el
+Capa de ARCKHÉ sobre **HOLO** (Zubair Trabzada, AI Workshop): un «deck» que funciona en el
 navegador y transforma tu cámara web en una interfaz: pellizcas una tarjeta en el aire, la arrastras,
 la lanzas, juntas las manos para hacer zoom y haces la señal de paz para ordenar todo de nuevo.
 
@@ -17,14 +17,14 @@ propia página**, y los cuadros de la cámara no salen de tu equipo. Sin API key
 
 > **Este repositorio NO es el proyecto original.** El código de HOLO es de Zubair Trabzada,
 > MIT, y está en **https://github.com/zubair-trabzada/holo-gestures**. Aquí están:
-> el **análisis** de lo que se puede hacer con esto en INEMA ([ANALISE.md](ANALISE.md)), las
+> el **análisis** de lo que se puede hacer con esto en ARCKHÉ ([ANALISE.md](ANALISE.md)), las
 > **evidencias** de que funciona en Linux y la **adaptación a PT-BR**.
 
 ## Ejecútalo en 2 minutos
 
 ```bash
 bash scripts/baixar-upstream.sh     # clona el repo oficial en upstream/
-python3 scripts/aplicar-ptbr.py     # aplica la capa PT-BR + notas de INEMA
+python3 scripts/aplicar-ptbr.py     # aplica la capa PT-BR + notas de ARCKHÉ
 cd upstream && python3 server.py    # solo la biblioteca estándar de Python 3
 ```
 
@@ -64,7 +64,7 @@ fijo a `pt-BR`). Guarda el original en `holo.html.original` y **avisa** si el au
 cambió algún fragmento, en lugar de traducir a medias. Después de un `git pull` en
 el upstream, solo hay que volver a ejecutarlo.
 
-Las notas de ejemplo en `notas-inema/` reemplazan las del autor; `holo.json` pasa a
+Las notas de ejemplo en `notas-ARCKHÉ/` reemplazan las del autor; `holo.json` pasa a
 apuntar a ellas automáticamente.
 
 ## Tus propias notas
@@ -84,4 +84,4 @@ y los archivos, en tarjetas:
 - **Modelos 3D** — escaneos del Smithsonian (Apollo 11, Triceratops), CC0.
 - El **PDF «HOLO Start Here»** y el texto de la publicación son material original de Zubair: **no se
   redistribuyen aquí**, solo se citan como fuente.
-- Lo nuestro (análisis, adaptación a PT-BR, guía): MIT, INEMA.
+- Lo nuestro (análisis, adaptación a PT-BR, guía): MIT, ARCKHÉ.

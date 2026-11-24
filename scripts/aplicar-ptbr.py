@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Aplica a camada PT-BR do INEMA em cima do HOLO original (upstream/).
+"""Aplica a camada PT-BR do ARCKHÉ em cima do HOLO original (upstream/).
 
 Por que patch e nao um fork: o codigo do Zubair continua evoluindo (v7 e contando).
 Mantendo a traducao como um conjunto de substituicoes exatas, um `git pull` no
@@ -75,7 +75,7 @@ SUBS = [
         || vs.find(v => /arthur/i.test(v.name) && v.lang === 'en-GB')
         || vs.find(v => /uk english male/i.test(v.name))
         || vs.find(v => v.lang === 'en-GB') || null; }""",
-     """  // INEMA: fala em português do Brasil. Preferimos uma voz masculina pt-BR (o
+     """  // ARCKHÉ: fala em português do Brasil. Preferimos uma voz masculina pt-BR (o
   // mordomo), caímos pra qualquer pt-BR e só então pro inglês do original.
   jVoice = vs.find(v => /pt[-_]BR/i.test(v.lang) && /(daniel|felipe|ricardo|male|google)/i.test(v.name))
         || vs.find(v => /pt[-_]BR/i.test(v.lang))
@@ -138,8 +138,8 @@ def main():
         open(alvo, 'w', encoding='utf-8').write(s)
     print(f"[ptbr] {len(feitas)} trecho(s) traduzido(s), {len(ja)} já estavam, {len(faltando)} perdido(s)")
 
-    # notas de exemplo do INEMA no lugar das notas em inglês do autor
-    notas = os.path.join(raiz, 'notas-inema')
+    # notas de exemplo do ARCKHÉ no lugar das notas em inglês do autor
+    notas = os.path.join(raiz, 'notas-ARCKHÉ')
     if os.path.isdir(notas):
         cfg = os.path.join(raiz, a.upstream, 'holo.json')
         open(cfg, 'w', encoding='utf-8').write('{"folder": "%s"}\n' % notas)

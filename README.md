@@ -1,4 +1,4 @@
-﻿# ðŸ–ï¸ HOLO MÃ£os â€” controle a tela com as mÃ£os, em portuguÃªs
+# ðŸ–ï¸ HOLO MÃ£os â€” controle a tela com as mÃ£os, em portuguÃªs
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -8,13 +8,13 @@
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
-[![HOLO MÃ£os](guia/assets/banner.jpg)](https://inematds.github.io/holo-maos/guia/)
+[![HOLO MÃ£os](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/holo-maos/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
-Camada INEMA em cima do **HOLO** (Zubair Trabzada, AI Workshop): um "deck" que roda no
+Camada ARCKHÉ em cima do **HOLO** (Zubair Trabzada, AI Workshop): um "deck" que roda no
 navegador e transforma a sua webcam em interface â€” vocÃª belisca um cartÃ£o no ar, arrasta,
 arremessa, junta duas mÃ£os pra dar zoom, e faz o sinal de paz pra arrumar tudo de volta.
 
@@ -23,14 +23,14 @@ prÃ³pria pÃ¡gina**, e os quadros da cÃ¢mera nÃ£o saem da sua mÃ¡quina.
 
 > **Este repositÃ³rio NÃƒO Ã© o projeto original.** O cÃ³digo do HOLO Ã© do Zubair Trabzada,
 > MIT, e mora em **https://github.com/zubair-trabzada/holo-gestures**. Aqui ficam:
-> a **anÃ¡lise** do que dÃ¡ pra fazer com isso no INEMA ([ANALISE.md](ANALISE.md)), as
+> a **anÃ¡lise** do que dÃ¡ pra fazer com isso no ARCKHÉ ([ANALISE.md](ANALISE.md)), as
 > **evidÃªncias** de que roda no Linux, e a **adaptaÃ§Ã£o em PT-BR**.
 
 ## Rodar em 2 minutos
 
 ```bash
 bash scripts/baixar-upstream.sh     # clona o repo oficial em upstream/
-python3 scripts/aplicar-ptbr.py     # aplica a camada PT-BR + notas do INEMA
+python3 scripts/aplicar-ptbr.py     # aplica a camada PT-BR + notas do ARCKHÉ
 cd upstream && python3 server.py    # sÃ³ a biblioteca padrÃ£o do Python 3
 ```
 
@@ -70,7 +70,7 @@ fixo para `pt-BR`). Guarda o original em `holo.html.original` e **avisa** se o a
 mudou algum trecho, em vez de traduzir pela metade. Depois de um `git pull` no
 upstream, Ã© sÃ³ rodar de novo.
 
-As notas de exemplo em `notas-inema/` substituem as do autor â€” o `holo.json` passa a
+As notas de exemplo em `notas-ARCKHÉ/` substituem as do autor â€” o `holo.json` passa a
 apontar para elas automaticamente.
 
 ## Suas prÃ³prias notas
@@ -90,7 +90,7 @@ arquivos viram os cartÃµes:
 - **Modelos 3D** â€” digitalizaÃ§Ãµes do Smithsonian (Apollo 11, Triceratops), CC0.
 - O **PDF "HOLO Start Here"** e o texto do post sÃ£o material autoral do Zubair: **nÃ£o sÃ£o
   redistribuÃ­dos aqui**, sÃ³ citados como fonte.
-- O que Ã© nosso (anÃ¡lise, adaptaÃ§Ã£o PT-BR, guia): MIT, INEMA.
+- O que Ã© nosso (anÃ¡lise, adaptaÃ§Ã£o PT-BR, guia): MIT, ARCKHÉ.
 
 ---
 

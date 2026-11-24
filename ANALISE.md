@@ -1,4 +1,4 @@
-# Análise — o que dá pra fazer com o HOLO na comunidade INEMA
+# Análise — o que dá pra fazer com o HOLO na comunidade ARCKHÉ
 
 Levantamento feito em **21/09/2026** a partir do post gratuito do Zubair Trabzada
 (AI Workshop Lite), do zip e PDF da aula, e do vídeo de 12min32 transcrito.
@@ -41,23 +41,23 @@ O projeto é 100% em inglês, de ponta a ponta:
 
 | Lacuna encontrada no código | Onde | O que fazer |
 |---|---|---|
-| Voz do JARVIS fixada em inglês britânico (`/daniel/i`, `v.lang === 'en-GB'`) | `holo.html:729-733` | cair pra `pt-BR` do `speechSynthesis`, ou plugar a voz do **inemavox** (chatterbox / rachel) |
+| Voz do JARVIS fixada em inglês britânico (`/daniel/i`, `v.lang === 'en-GB'`) | `holo.html:729-733` | cair pra `pt-BR` do `speechSynthesis`, ou plugar a voz do **ARCKHÉvox** (chatterbox / rachel) |
 | Falas do assistente em inglês (`'Filed, sir.'`, `'Clean slate, sir.'` …) | `holo.html:~736-745` | ~12 strings — traduzir com voz de mordomo em PT ("Arquivado, senhor.") |
 | Legenda de gestos e avisos na tela em inglês (`RETRY CAMERA`, `PINCH ANYWHERE`…) | `holo.html` | tradução direta, é texto curto |
-| Notas de exemplo em inglês, sobre a comunidade dele | `sample-notes/` | trocar por notas INEMA — aí o demo já vira conteúdo nosso |
+| Notas de exemplo em inglês, sobre a comunidade dele | `sample-notes/` | trocar por notas ARCKHÉ — aí o demo já vira conteúdo nosso |
 | Instruções de câmera só pra Mac/Chrome | PDF do autor | escrever o passo a passo Linux/Windows, com o `?sim=1` pra quem não tem webcam |
 | Constantes de sensibilidade sem explicação em PT | `PINCH_IN=.30, PINCH_OUT=.42, PINCH_EARN=2, AMP=1.45` | explicar o que cada número faz — é o que faz "não pega meu belisco" virar ajuste de 1 linha |
 
 **Nenhuma dessas mudanças exige tocar no motor de rastreamento.** É tradução + configuração,
 o tipo de trabalho que a gente já faz bem e barato.
 
-## 5. O ângulo INEMA (o que NÃO é só traduzir o material dele)
+## 5. O ângulo ARCKHÉ (o que NÃO é só traduzir o material dele)
 
-1. **Apontar o `holo.json` para as notas de um curso INEMA.** As pastas viram orbes e os
+1. **Apontar o `holo.json` para as notas de um curso ARCKHÉ.** As pastas viram orbes e os
    arquivos viram cartões — ou seja, dá pra "folhear com as mãos" o material de um curso.
    É uma demonstração de segundo cérebro usando conteúdo que já é nosso.
-2. **Voz em português pelo inemavox.** O mordomo falando PT-BR muda completamente a
-   recepção com o público 40+, que é o público do INEMA.PRO.
+2. **Voz em português pelo ARCKHÉvox.** O mordomo falando PT-BR muda completamente a
+   recepção com o público 40+, que é o público do ARCKHÉ.PRO.
 3. **Acessibilidade, não cosplay do Homem de Ferro.** Controlar a tela sem encostar no
    mouse tem leitura óbvia pra quem tem limitação motora ou dor no punho. Esse é o
    enquadramento que diferencia nosso conteúdo do "olha que legal" do YouTube.
@@ -76,7 +76,7 @@ o tipo de trabalho que a gente já faz bem e barato.
 
 **Fazer o guia de projeto primeiro** (`guia/index.html` neste repo, publicado no GitHub Pages
 e registrado no portal), com a adaptação PT-BR mínima junto: voz em português, as ~12 falas
-do mordomo traduzidas, legenda traduzida e notas de exemplo do INEMA. É o menor caminho até
+do mordomo traduzidas, legenda traduzida e notas de exemplo do ARCKHÉ. É o menor caminho até
 algo que a comunidade *usa no mesmo dia*, e já produz o material bruto (prints, clipes de
 gesto) para o vídeo e para o post VIP depois.
 
