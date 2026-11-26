@@ -1,8 +1,8 @@
-# 🖐️ HOLO Mãos — control your screen with your hands, in Portuguese
+# 🖐️ HOLO Mêos — control your screen with your hands, in Portuguese
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![HOLO Mãos](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+[![HOLO Mêos](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 ## 📖 User guide
 

@@ -1,10 +1,10 @@
 # PARA QUE ISSO SERVE DE VERDADE
 
-Como substituto do mouse no dia a dia, não serve: braço no ar cansa em minutos.
+Como substituto do mouse no dia a dia, nêo serve: braço no ar cansa em minutos.
 
 O que tem uso real:
 
-- APRESENTAÇÃO sem controle remoto — passar slide com um gesto, à distância.
-- TOTEM / BALCÃO sem toque — padaria, clínica, recepção. Ninguém encosta na tela.
-- ACESSIBILIDADE — quem tem dor no punho ou limitação de movimento opera sem mouse.
-- AULA — mostrar visão computacional rodando de verdade, sem nuvem e sem chave de API.
+- APRESENTAÇêO sem controle remoto — passar slide com um gesto, à distância.
+- TOTEM / BALCêO sem toque — padaria, clínica, recepçêo. Ninguém encosta na tela.
+- ACESSIBILIDADE — quem tem dor no punho ou limitaçêo de movimento opera sem mouse.
+- AULA — mostrar visêo computacional rodando de verdade, sem nuvem e sem chave de API.

@@ -1,4 +1,4 @@
-# AJUSTAR PARA A SUA MÃO
+# AJUSTAR PARA A SUA MêO
 
 No arquivo holo.html, perto do começo do script:
 

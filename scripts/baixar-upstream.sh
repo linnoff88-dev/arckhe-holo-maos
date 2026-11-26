@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Baixa o HOLO original (Zubair Trabzada, MIT) em upstream/.
-# Não versionamos o código dele aqui: são ~51 MB (MediaPipe wasm + modelos 3D) e o
+# Nêo versionamos o código dele aqui: sêo ~51 MB (MediaPipe wasm + modelos 3D) e o
 # repo oficial já existe. Assim a gente acompanha as atualizações dele de graça.
 set -euo pipefail
 REPO="https://github.com/zubair-trabzada/holo-gestures.git"
