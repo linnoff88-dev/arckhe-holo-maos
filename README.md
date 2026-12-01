@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![HOLO Mãos](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-holo-maos/guia/)
+[![HOLO Mãos](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-holo-maos/guia/index.html)
 
 ## 📖 Guia de uso
 
