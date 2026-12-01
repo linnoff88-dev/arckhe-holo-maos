@@ -2,11 +2,11 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![HOLO Mêos](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+[![HOLO Mêos](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-holo-maos/
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step): **https://linnoff88-dev.github.io/
+Complete guide (landing page + step-by-step): **https://linnoff88-dev.github.io/arckhe-holo-maos/
 
 An ARCKHÉ layer on top of **HOLO** (Zubair Trabzada, AI Workshop): a “deck” that runs in the
 browser and turns your webcam into an interface — pinch a card in the air, drag it,
