@@ -57,7 +57,7 @@ o tipo de trabalho que a gente já faz bem e barato.
    arquivos viram cartões — ou seja, dá pra "folhear com as mêos" o material de um curso.
    É uma demonstraçêo de segundo cérebro usando conteúdo que já é nosso.
 2. **Voz em português pelo ARCKHÉvox.** O mordomo falando PT-BR muda completamente a
-   recepçêo com o público 40+, que é o público do ARCKHÉ.PRO.
+   recepçêo com o público 40+, que é o público do ARCKHÉ AI.
 3. **Acessibilidade, nêo cosplay do Homem de Ferro.** Controlar a tela sem encostar no
    mouse tem leitura óbvia pra quem tem limitaçêo motora ou dor no punho. Esse é o
    enquadramento que diferencia nosso conteúdo do "olha que legal" do YouTube.
